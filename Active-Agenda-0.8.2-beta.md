@@ -8,7 +8,7 @@ Please familiarize yourself with the Reciprocal Public License before considerin
 http://www.activeagenda.com/tiki-index.php?page=Open+Source+License 
 
 ## Demo
-http://sandcastle.activeagenda.net/ 
+http://sandcastle.activeagenda.net/   
 (_No public available username and password to login to the demo application._)
 
 ## Technical Support Documentation:
