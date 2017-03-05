@@ -22,7 +22,7 @@ http://activeagenda.com/
 
 # ORQA Demo
 http://demo.orqa.biz  
-Public demo of modified Active Agenda with some custom extensions. Login and password are provided in the input fields (demodr/orqapass) on page load. The exact version of the software can not be determined but should be close to 0.8.2-beta.
+Public demo of modified Active Agenda with some custom extensions. Login and password are provided in the input fields (demodr/orqapass) on the start page. The exact version of the software can not be determined but should be close to 0.8.2-beta.
 
 
 # The story behind Active Agenda
