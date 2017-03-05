@@ -17,5 +17,5 @@ http://activeagenda.com/tiki-index.php?page=Quick+Guide
 http://activeagenda.com/ 
 
 # The story behind Active Agenda
-To learn more about the (crime) story behind Active Agenda read the preview of the book from Dan Zahlis one of the two main creators of the package:
+To learn more about the (crime) story behind Active Agenda read the preview of the book written by Dan Zahlis, one of the two main creators of the package:
 https://www.amazon.com/Evidence-Reality-Interview-Daniel-Zahlis/dp/1523494921
