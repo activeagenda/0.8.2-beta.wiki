@@ -16,3 +16,5 @@ http://activeagenda.com/tiki-index.php?page=Quick+Guide
 ## Active Agenda Web Site
 http://activeagenda.com/ 
 
+# The story behind Active Agenda
+https://www.amazon.com/Evidence-Reality-Interview-Daniel-Zahlis/dp/1523494921
