@@ -1,4 +1,4 @@
-# Extract from description on [Sourceforge](https://sourceforge.net/projects/activeagenda/) 
+# Project description on [Sourceforge](https://sourceforge.net/projects/activeagenda/) 
 
 Active Agenda is a browser-based application for operational risk management (OpRisk). It consists of the OpRisk application & the PHP application generator (spec2app) used to convert XML module specs to a browser application atop a MySQL database.
 
@@ -13,5 +13,6 @@ http://activeagenda.com/tiki-index.php?page=The+Technology
 ## Quick Guide:
 http://activeagenda.com/tiki-index.php?page=Quick+Guide 
 
-## [Active Agenda Web Site](http://activeagenda.com/) 
+## Active Agenda Web Site
+http://activeagenda.com/ 
 
