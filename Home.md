@@ -28,4 +28,4 @@ Public demo of modified Active Agenda with some custom extensions. Login and pas
 
 ## The story behind Active Agenda
 To learn more about the (crime) story behind Active Agenda **look inside** the preview of the book at 
-https://www.amazon.com/Evidence-Reality-Interview-Daniel-Zahlis/dp/1523494921 written by Dan Zahlis beside of Mattias Thorslund one of the main creators of the package. 
+https://www.amazon.com/Evidence-Reality-Interview-Daniel-Zahlis/dp/1523494921 written by Dan Zahlis, beside of Mattias Thorslund, one of the main creators of the package. 
