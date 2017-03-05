@@ -7,6 +7,9 @@ Please familiarize yourself with the Reciprocal Public License before considerin
 ## Open Source License
 http://www.activeagenda.com/tiki-index.php?page=Open+Source+License 
 
+## Demo
+http://sandcastle.activeagenda.net/ 
+
 ## Technical Support Documentation:
 http://activeagenda.com/tiki-index.php?page=The+Technology 
 
@@ -15,6 +18,10 @@ http://activeagenda.com/tiki-index.php?page=Quick+Guide
 
 ## Active Agenda Web Site
 http://activeagenda.com/ 
+
+# Other demo
+Public demo of Active Agenda with login and password provided. The version of the software can not be determined
+http://demo.orqa.biz
 
 # The story behind Active Agenda
 To learn more about the (crime) story behind Active Agenda **look inside** the preview of the book written by Dan Zahlis, one of the two main creators of the package, at 
